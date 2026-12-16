@@ -1,2 +1,2 @@
-# waay
+# activity
 wst-activity
